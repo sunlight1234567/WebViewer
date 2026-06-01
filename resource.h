@@ -7,9 +7,15 @@
 #define IDS_ABOUTBOX                    101
 #define IDD_WEB_DIALOG                  102
 #define IDR_MAINFRAME                   128
-#define IDC_BTN_GO                      1002
-#define IDC_EDIT_URL                    1003
-#define IDC_EXPLORER1                   1004
+#define IDC_BTN_BACK                    1001
+#define IDC_BTN_FORWARD                 1002
+#define IDC_BTN_REFRESH                 1003
+#define IDC_BTN_HOME                    1004
+#define IDC_BTN_GO                      1005
+#define IDC_EDIT_URL                    1006
+#define IDC_EXPLORER1                   1007
+#define IDC_BTN_BOOKMARK                1008
+#define IDC_COMBO_BOOKMARKS             1009
 
 // Next default values for new objects
 // 
@@ -17,7 +23,7 @@
 #ifndef APSTUDIO_READONLY_SYMBOLS
 #define _APS_NEXT_RESOURCE_VALUE        131
 #define _APS_NEXT_COMMAND_VALUE         32771
-#define _APS_NEXT_CONTROL_VALUE         1005
+#define _APS_NEXT_CONTROL_VALUE         1010
 #define _APS_NEXT_SYMED_VALUE           101
 #endif
 #endif
